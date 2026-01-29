@@ -1,0 +1,21 @@
+{
+  "url": "人工智能",
+  "error": "Invalid URL",
+  "keywordAnalysis": {
+    "hasMatch": false,
+    "matchedKeywords": [],
+    "totalMatches": 0
+  },
+  "analysis": {
+    "sentiment": {
+      "score": 0,
+      "sentiment": "neutral",
+      "positive": 0,
+      "negative": 0
+    },
+    "heat": 0,
+    "keywords": [],
+    "timestamp": "2026-01-29T03:25:46.492Z"
+  },
+  "timestamp": "2026-01-29T03:25:46.492Z"
+}

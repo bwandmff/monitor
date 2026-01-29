@@ -1,0 +1,56 @@
+{
+  "url": "https://news.example2.com",
+  "title": "某公司产品出现质量问题",
+  "content": "近期有多名消费者反映该公司产品存在严重质量问题，用户体验差，售后服务也不到位，令人失望。",
+  "keywordAnalysis": {
+    "hasMatch": true,
+    "matchedKeywords": [
+      {
+        "keyword": "质量",
+        "count": 2
+      },
+      {
+        "keyword": "问题",
+        "count": 2
+      }
+    ],
+    "totalMatches": 4
+  },
+  "analysis": {
+    "original_data": {
+      "url": "https://news.example2.com",
+      "title": "某公司产品出现质量问题",
+      "content": "近期有多名消费者反映该公司产品存在严重质量问题，用户体验差，售后服务也不到位，令人失望。",
+      "keywordAnalysis": {
+        "hasMatch": true,
+        "matchedKeywords": [
+          {
+            "keyword": "质量",
+            "count": 2
+          },
+          {
+            "keyword": "问题",
+            "count": 2
+          }
+        ],
+        "totalMatches": 4
+      }
+    },
+    "sentiment": {
+      "score": -1,
+      "sentiment": "negative",
+      "positive": 0,
+      "negative": 3,
+      "total_analyzed": 3
+    },
+    "heat": 42,
+    "keywords": [
+      "近期有多名消费者反映该公司产品存在严重质量问题",
+      "用户体验差",
+      "售后服务也不到位",
+      "令人失望"
+    ],
+    "timestamp": "2026-01-29T02:33:13.026Z"
+  },
+  "timestamp": "2026-01-29T02:33:13.026Z"
+}

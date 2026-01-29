@@ -1,0 +1,20 @@
+{
+  "url": "https://example.com",
+  "title": "示例标题",
+  "content": "这是一个包含人工智能和科技创新的示例内容",
+  "keywordAnalysis": {
+    "hasMatch": true,
+    "matchedKeywords": [
+      {
+        "keyword": "人工智能",
+        "count": 1
+      },
+      {
+        "keyword": "创新",
+        "count": 1
+      }
+    ],
+    "totalMatches": 2
+  },
+  "timestamp": "2026-01-29T02:07:01.213Z"
+}

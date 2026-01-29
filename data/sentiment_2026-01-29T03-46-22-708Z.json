@@ -1,0 +1,22 @@
+{
+  "type": "url_monitor",
+  "url": "https://www.baidu.com/",
+  "title": "百度一下，你就知道",
+  "content_length": 374930,
+  "success": true,
+  "taskId": "task_1769658382442_cepg54ocv",
+  "executedAt": "2026-01-29T03:46:22.708Z",
+  "analysis": {
+    "sentiment": {
+      "score": 0,
+      "sentiment": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "total_analyzed": 0
+    },
+    "heat": 1,
+    "keywords": [],
+    "timestamp": "2026-01-29T03:46:22.708Z"
+  },
+  "timestamp": "2026-01-29T03:46:22.708Z"
+}

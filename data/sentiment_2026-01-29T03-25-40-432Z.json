@@ -1,0 +1,25 @@
+{
+  "url": "https://www.baidu.com",
+  "title": "百度一下，你就知道",
+  "success": true,
+  "content": "if (navigator.userAgent.indexOf('Edge') > -1) {\n        var body = document.querySelector('body');\n        body.className += ' browser-edge';\n    }\n<style data-for=\"result\" type=\"text/css\" >html{font-size:100px}html body{font-size:.14rem;font-size:14px}body{color:#333;background:#fff;padding:6px 0 0;margin:0;position:relative}body,th,td,.p1,.p2{font-family:arial}p,form,ol,ul,li,dl,dt,dd,h3{margin:0;padding:0;list-style:none}input{padding-top:0;padding-bottom:0;-moz-box-sizing:border-box;-webkit-...",
+  "analysis": {
+    "sentiment": {
+      "score": 0,
+      "sentiment": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "total_analyzed": 0
+    },
+    "heat": 6,
+    "keywords": [
+      "body",
+      "font",
+      "padding",
+      "size",
+      "px"
+    ],
+    "timestamp": "2026-01-29T03:25:40.432Z"
+  },
+  "timestamp": "2026-01-29T03:25:40.432Z"
+}

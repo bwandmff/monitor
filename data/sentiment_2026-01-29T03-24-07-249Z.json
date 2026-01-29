@@ -1,0 +1,7 @@
+{
+  "taskId": "task_1769657047076_05hpjh4ci",
+  "executedAt": "2026-01-29T03:24:07.249Z",
+  "error": "Converting circular structure to JSON\n    --> starting at object with constructor 'Object'\n    |     property 'analysis' -> object with constructor 'Object'\n    --- property 'original_data' closes the circle",
+  "success": false,
+  "timestamp": "2026-01-29T03:24:07.249Z"
+}

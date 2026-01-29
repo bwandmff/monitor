@@ -1,0 +1,56 @@
+{
+  "url": "https://news.example1.com",
+  "title": "人工智能技术发展报告",
+  "content": "人工智能技术正在快速发展，深度学习和机器学习算法不断优化，为各行各业带来变革。专家认为这是积极的发展趋势。",
+  "keywordAnalysis": {
+    "hasMatch": true,
+    "matchedKeywords": [
+      {
+        "keyword": "人工智能",
+        "count": 2
+      },
+      {
+        "keyword": "技术",
+        "count": 1
+      }
+    ],
+    "totalMatches": 3
+  },
+  "analysis": {
+    "original_data": {
+      "url": "https://news.example1.com",
+      "title": "人工智能技术发展报告",
+      "content": "人工智能技术正在快速发展，深度学习和机器学习算法不断优化，为各行各业带来变革。专家认为这是积极的发展趋势。",
+      "keywordAnalysis": {
+        "hasMatch": true,
+        "matchedKeywords": [
+          {
+            "keyword": "人工智能",
+            "count": 2
+          },
+          {
+            "keyword": "技术",
+            "count": 1
+          }
+        ],
+        "totalMatches": 3
+      }
+    },
+    "sentiment": {
+      "score": 1,
+      "sentiment": "positive",
+      "positive": 3,
+      "negative": 0,
+      "total_analyzed": 3
+    },
+    "heat": 32,
+    "keywords": [
+      "人工智能技术正在快速发展",
+      "深度学习和机器学习算法不断优化",
+      "为各行各业带来变革",
+      "专家认为这是积极的发展趋势"
+    ],
+    "timestamp": "2026-01-29T02:33:13.021Z"
+  },
+  "timestamp": "2026-01-29T02:33:13.023Z"
+}

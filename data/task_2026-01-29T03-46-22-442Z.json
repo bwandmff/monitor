@@ -1,0 +1,12 @@
+{
+  "id": "task_1769658382442_cepg54ocv",
+  "type": "url",
+  "target": "https://www.baidu.com/",
+  "frequency": "hourly",
+  "immediate": true,
+  "createdAt": "2026-01-29T03:46:22.442Z",
+  "lastRun": null,
+  "status": "active",
+  "results": [],
+  "created_at": "2026-01-29T03:46:22.442Z"
+}

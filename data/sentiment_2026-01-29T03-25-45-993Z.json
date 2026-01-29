@@ -1,0 +1,22 @@
+{
+  "type": "keyword_monitor",
+  "keyword": "人工智能",
+  "urls_checked": 3,
+  "matches_found": 3,
+  "summary": "在监控关键词 \"人工智能\" 时发现了相关内容",
+  "success": true,
+  "taskId": "task_1769657145990_j5v798mds",
+  "executedAt": "2026-01-29T03:25:45.993Z",
+  "analysis": {
+    "sentiment": {
+      "score": 0,
+      "sentiment": "neutral",
+      "positive": 0,
+      "negative": 0
+    },
+    "heat": 0,
+    "keywords": [],
+    "timestamp": "2026-01-29T03:25:45.993Z"
+  },
+  "timestamp": "2026-01-29T03:25:45.993Z"
+}

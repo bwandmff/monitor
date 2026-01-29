@@ -1,0 +1,15 @@
+{
+  "id": "task_1769652421216_9x326vjpw",
+  "type": "url",
+  "target": "https://www.163.com",
+  "frequency": "hourly",
+  "keywords": [
+    "科技",
+    "创新"
+  ],
+  "createdAt": "2026-01-29T02:07:01.216Z",
+  "lastRun": null,
+  "status": "active",
+  "results": [],
+  "created_at": "2026-01-29T02:07:01.216Z"
+}
